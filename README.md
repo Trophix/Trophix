@@ -2,7 +2,7 @@
 
 # nafqo
 
-**🔧 Full-Stack, Roblox & Server Dev**
+**Full-Stack, Roblox & Server Dev**
 
 <br/>
 
@@ -18,6 +18,6 @@
 ---
 
 ### Projects
-- 🔧 **Full-Stack Dev & Project Creator**
-- 🎮 **Roblox Systems** — Luau, Rojo & modular UI
-- 🖥️ **Game & Docker Servers** — Minecraft SMP, Bots & automated Backups
+- **Full-Stack Dev & Project Creator**
+- **Roblox Systems** — Luau, Rojo & modular UI
+- **Game & Docker Servers** — Minecraft SMP, Bots & automated Backups
