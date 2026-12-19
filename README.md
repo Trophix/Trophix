@@ -4,20 +4,13 @@
 
 **Full-Stack, Roblox & Server Dev**
 
-<br/>
-
-![Luau](https://shields.io)
-![Rojo](https://shields.io)
-![Node.js](https://shields.io)
-![Python](https://shields.io)
-![Docker](https://shields.io)
-![Git](https://shields.io)
+`Luau` · `Rojo` · `Node.js` · `Python` · `Docker` · `Git`
 
 </div>
 
 ---
 
-### Projects
-- **Full-Stack Dev & Project Creator**
+### Focus
+- **Full-Stack Dev & Tooling** — Automation, Bots & Web
 - **Roblox Systems** — Luau, Rojo & modular UI
-- **Game & Docker Servers** — Minecraft SMP, Bots & automated Backups
+- **Game & Docker Servers** — Minecraft SMP & automated Backups
